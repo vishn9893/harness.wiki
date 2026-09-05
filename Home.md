@@ -1,7 +1,5 @@
 # NIGHTFALL // Local Agent
 
-A local-first VS Code coding agent for OpenAI-compatible models, built for private, transparent, and controlled software development.
-
 Welcome to the NIGHTFALL repository wiki.
 
 NIGHTFALL is a local-first coding agent for Visual Studio Code. It connects to OpenAI-compatible servers, including local `llama.cpp` deployments, so you can explore, modify, debug, and understand code while keeping project data under your control.
@@ -34,15 +32,6 @@ By default, NIGHTFALL connects to:
 ```text
 http://127.0.0.1:8082/v1
 ```
-
-## Wiki guide
-
-- [[NIGHTFALL Local Agent — Repository Guide]]
-- [[Configuration and Settings]]
-- [[Agent Modes]]
-- [[Permissions and Safety]]
-- [[MCP Integration]]
-- [[Development Guide]]
 
 ## Project principles
 
